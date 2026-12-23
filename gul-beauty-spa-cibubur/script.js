@@ -6,36 +6,48 @@ const SERVICES = [
     name: "Body Massage Relaksasi",
     category: "massage",
     categoryLabel: "Massage",
+    duration: "60 – 90 Menit",
+    selectValue: "Body Massage Relaksasi",
     description: "Pijat seluruh tubuh dengan teknik lembut hingga sedang untuk melancarkan peredaran darah, meredakan pegal, dan mengembalikan kebugaran."
   },
   {
     name: "Refleksi Kaki & Punggung",
     category: "massage",
     categoryLabel: "Refleksi",
+    duration: "45 – 60 Menit",
+    selectValue: "Refleksi Kaki & Punggung",
     description: "Fokus pada titik-titik refleksi kaki, bahu, dan punggung yang sering tegang akibat aktivitas harian."
   },
   {
     name: "Traditional Javanese Massage",
     category: "massage",
     categoryLabel: "Massage",
+    duration: "90 Menit",
+    selectValue: "Body Massage Relaksasi",
     description: "Pijat tradisional dengan minyak aromaterapi hangat untuk membantu tubuh melepas lelah secara menyeluruh."
   },
   {
     name: "Body Scrub & Lulur Tradisional",
     category: "body-care",
     categoryLabel: "Body Spa",
+    duration: "60 Menit",
+    selectValue: "Paket Massage + Lulur / Body Scrub",
     description: "Perawatan eksfoliasi lembut untuk mengangkat sel kulit mati sehingga kulit terasa lebih halus, cerah, dan segar."
   },
   {
     name: "Paket Spa Lengkap (Massage + Lulur)",
     category: "body-care",
     categoryLabel: "Paket Favorit",
+    duration: "90 – 120 Menit",
+    selectValue: "Paket Massage + Lulur / Body Scrub",
     description: "Kombinasi pijat relaksasi dan lulur tubuh dalam satu sesi perawatan menyeluruh untuk memanjakan diri."
   },
   {
     name: "Facial & Perawatan Wajah",
     category: "beauty",
     categoryLabel: "Kecantikan",
+    duration: "60 Menit",
+    selectValue: "Facial & Perawatan Wajah",
     description: "Pembersihan wajah mendalam disertai pijat relaksasi area wajah agar kulit tampak lebih bersih, lembap, dan segar."
   }
 ];
@@ -53,15 +65,33 @@ function renderServices(filterCategory = "all") {
     .map(
       (item) => `
       <article class="service-card">
-        <div class="service-card-head">
-          <h3>${item.name}</h3>
-          <span class="service-tag">${item.categoryLabel}</span>
+        <div>
+          <div class="service-card-head">
+            <h3>${item.name}</h3>
+            <span class="service-tag">${item.categoryLabel}</span>
+          </div>
+          <p>${item.description}</p>
         </div>
-        <p>${item.description}</p>
+        <div class="service-card-foot">
+          <span class="service-duration">Durasi ${item.duration}</span>
+          <button type="button" class="service-book-btn" data-select="${item.selectValue}">
+            Pilih Sesi &rarr;
+          </button>
+        </div>
       </article>
     `
     )
     .join("");
+
+  servicesGrid.querySelectorAll(".service-book-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const choice = document.getElementById("treatmentChoice");
+      if (choice) {
+        choice.value = btn.dataset.select;
+      }
+      document.getElementById("reservasi").scrollIntoView({ behavior: "smooth" });
+    });
+  });
 }
 
 serviceTabs.forEach((tab) => {
