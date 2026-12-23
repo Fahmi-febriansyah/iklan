@@ -1,0 +1,2 @@
+# Mencegah daftar folder proyek tampil ke publik jika URL tidak lengkap
+Options -Indexes
