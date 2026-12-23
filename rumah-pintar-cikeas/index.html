@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rumah Pintar Cikeas — Pusat Belajar Gratis &amp; Pemberdayaan Warga</title>
+  <meta
+    name="description"
+    content="Rumah Pintar Cikeas di Jl. Letda Nasir No. 33, Nagrak, Gunung Putri, Bogor. Fasilitas belajar gratis berbasis fun learning untuk anak-anak dan pelatihan keterampilan bagi perempuan di bawah naungan Yayasan Tunggadewi."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Rumah Pintar Cikeas">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Rumah Pintar Cikeas</span>
+          <span class="brand-sub">Yayasan Tunggadewi</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <a href="#sentra">4 Sentra Belajar</a>
+        <a href="#kegiatan">Ragam Kegiatan</a>
+        <a href="#tentang">Tentang &amp; Sejarah</a>
+        <a href="#faq">FAQ</a>
+        <a href="#partisipasi">Relawan &amp; Donasi</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#partisipasi" class="btn btn-cobalt btn-sm">Daftar / Kolaborasi</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav" hidden>
+      <a href="#sentra" class="mobile-link">4 Sentra Belajar</a>
+      <a href="#kegiatan" class="mobile-link">Ragam Kegiatan</a>
+      <a href="#tentang" class="mobile-link">Tentang &amp; Sejarah</a>
+      <a href="#faq" class="mobile-link">FAQ</a>
+      <a href="#partisipasi" class="mobile-link">Relawan &amp; Donasi</a>
+      <a href="#lokasi" class="mobile-link">Lokasi</a>
+      <a href="#partisipasi" class="btn btn-cobalt mobile-link">Daftar / Kolaborasi</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section + 3-Photo Bento -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-center">
+          <p class="hero-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2L2 7l10 5 10-5-10-5z" />
+              <path d="M2 17l10 5 10-5" />
+              <path d="M2 12l10 5 10-5" />
+            </svg>
+            Pendidikan Non-Formal Gratis &middot; Cikeas, Bogor
+          </p>
+          <h1>
+            Ruang Belajar Ceria untuk Anak,
+            <span>Wadah Karya bagi Ibu.</span>
+          </h1>
+          <p class="hero-lead">
+            Pusat belajar berbasis <em>fun learning</em> bebas biaya untuk anak-anak dan remaja, sekaligus ruang pelatihan keterampilan bagi para ibu dan perempuan di sekitar Cikeas dan Gunung Putri.
+          </p>
+          <div class="hero-cta">
+            <a href="#sentra" class="btn btn-cobalt btn-lg">Jelajahi 4 Sentra Belajar</a>
+            <a href="#partisipasi" class="btn btn-marigold btn-lg">Jadi Relawan / Donasi Buku</a>
+          </div>
+        </div>
+
+        <div class="bento-photos">
+          <figure class="bento-item bento-tall">
+            <img
+              src="assets/images/kids-learning.jpg"
+              alt="Anak-anak belajar bersama dengan metode fun learning di Rumah Pintar Cikeas"
+              loading="eager"
+            />
+            <figcaption>Belajar Sambil Bermain</figcaption>
+          </figure>
+          <figure class="bento-item">
+            <img
+              src="assets/images/classroom.jpg"
+              alt="Ruang kelas dan meja belajar yang rapi untuk bimbingan belajar anak"
+              loading="eager"
+            />
+            <figcaption>Bimbingan Belajar &amp; Bahasa</figcaption>
+          </figure>
+          <figure class="bento-item">
+            <img
+              src="assets/images/kids-computer.jpg"
+              alt="Pengenalan komputer dan literasi digital bagi anak-anak"
+              loading="eager"
+            />
+            <figcaption>Sentra Komputer &amp; Teknologi</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cobalt Key Facts Strip -->
+    <section class="facts-bar" aria-label="Ringkasan Program">
+      <div class="container facts-grid">
+        <div class="fact-item">
+          <strong>Sejak 2010</strong>
+          <span>Diinisiasi Almh. Ibu Ani Yudhoyono</span>
+        </div>
+        <div class="fact-item">
+          <strong>100% Gratis</strong>
+          <span>Bebas biaya belajar untuk warga sekitar</span>
+        </div>
+        <div class="fact-item">
+          <strong>4 Sentra Utama</strong>
+          <span>Buku, Panggung, Komputer &amp; Kriya</span>
+        </div>
+        <div class="fact-item">
+          <strong>Tunggadewi Foundation</strong>
+          <span>Pengelola Resmi &amp; Mitra Sosial</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Sentra Belajar Section -->
+    <section class="section sentra-section" id="sentra">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Program &amp; Fasilitas</p>
+            <h2>Empat Sentra Belajar &amp; Pemberdayaan</h2>
+            <p class="section-sub">
+              Setiap sentra dirancang agar anak-anak dapat belajar sesuai minatnya dan para ibu memiliki keterampilan produktif.
+            </p>
+          </div>
+          <div class="sentra-filters" role="tablist" aria-label="Filter Sentra">
+            <button class="filter-btn active" data-target="all" role="tab" aria-selected="true">Semua Sentra</button>
+            <button class="filter-btn" data-target="anak" role="tab" aria-selected="false">Untuk Anak &amp; Remaja</button>
+            <button class="filter-btn" data-target="ibu" role="tab" aria-selected="false">Untuk Ibu &amp; Keluarga</button>
+          </div>
+        </div>
+
+        <div class="sentra-grid" id="sentraGrid">
+          <article class="sentra-card" data-audience="anak">
+            <div class="sentra-icon icon-cobalt" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              </svg>
+            </div>
+            <span class="sentra-badge">Anak &amp; Remaja</span>
+            <h3>Sentra Buku (Perpustakaan)</h3>
+            <p>
+              Menyediakan koleksi buku bacaan anak, ensiklopedia ringan, serta kegiatan membaca bersama dan mendongeng untuk menumbuhkan minat baca sejak dini.
+            </p>
+            <ul class="sentra-points">
+              <li>Perpustakaan anak &amp; pojok baca nyaman</li>
+              <li>Kegiatan <em>storytelling</em> &amp; diskusi cerita</li>
+            </ul>
+          </article>
+
+          <article class="sentra-card" data-audience="anak">
+            <div class="sentra-icon icon-marigold" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                <line x1="9" y1="9" x2="9.01" y2="9" />
+                <line x1="15" y1="9" x2="15.01" y2="9" />
+              </svg>
+            </div>
+            <span class="sentra-badge">Anak &amp; Remaja</span>
+            <h3>Sentra Panggung &amp; Bermain</h3>
+            <p>
+              Ruang belajar interaktif berbasis permainan edukatif, bimbingan belajar pelajaran sekolah, hingga kelas Bahasa Inggris dengan pendekatan yang menyenangkan.
+            </p>
+            <ul class="sentra-points">
+              <li>Metode <em>fun learning</em> &amp; alat peraga edukatif</li>
+              <li>Bimbingan belajar &amp; kelas Bahasa Inggris</li>
+            </ul>
+          </article>
+
+          <article class="sentra-card" data-audience="anak">
+            <div class="sentra-icon icon-teal" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <span class="sentra-badge">Anak &amp; Remaja</span>
+            <h3>Sentra Komputer &amp; Teknologi</h3>
+            <p>
+              Membantu anak-anak mengenal perangkat komputer dan dasar literasi digital sebagai bekal penunjang pendidikan formal di sekolah.
+            </p>
+            <ul class="sentra-points">
+              <li>Pengenalan perangkat &amp; aplikasi dasar</li>
+              <li>Pendampingan tugas sekolah berbasis digital</li>
+            </ul>
+          </article>
+
+          <article class="sentra-card" data-audience="ibu">
+            <div class="sentra-icon icon-rose" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <line x1="20" y1="4" x2="8.12" y2="15.88" />
+                <line x1="14.47" y1="14.48" x2="20" y2="20" />
+                <line x1="8.12" y1="8.12" x2="12" y2="12" />
+              </svg>
+            </div>
+            <span class="sentra-badge badge-ibu">Ibu &amp; Perempuan</span>
+            <h3>Sentra Kriya &amp; Keterampilan</h3>
+            <p>
+              Pelatihan keterampilan praktis bagi para ibu rumah tangga untuk mendukung kreativitas serta kemandirian ekonomi keluarga.
+            </p>
+            <ul class="sentra-points">
+              <li>Pelatihan menjahit, memasak &amp; kerajinan tangan</li>
+              <li>Kelas berbagi keterampilan antar warga</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Activity Rhythm / Program Highlights Section -->
+    <section class="section activity-section" id="kegiatan">
+      <div class="container">
+        <div class="section-head-center">
+          <p class="section-label">Aktivitas di Rumah Pintar</p>
+          <h2>Ragam Kegiatan Belajar &amp; Komunitas</h2>
+          <p class="section-sub-center">
+            Kegiatan dilaksanakan pada hari kerja dan jam belajar dengan suasana kekeluargaan agar peserta nyaman mengikuti setiap sesi.
+          </p>
+        </div>
+
+        <div class="activity-grid">
+          <article class="activity-card">
+            <span class="activity-kicker">Kelompok Anak</span>
+            <h3>Literasi &amp; Bimbingan Belajar</h3>
+            <p>Pendampingan membaca, menulis, berhitung, dan membantu memahami tugas sekolah dengan cara yang santai.</p>
+          </article>
+          <article class="activity-card">
+            <span class="activity-kicker">Bahasa &amp; Digital</span>
+            <h3>Bahasa Inggris &amp; Komputer</h3>
+            <p>Pengenalan kosakata Bahasa Inggris sehari-hari serta praktik menggunakan komputer secara bertahap.</p>
+          </article>
+          <article class="activity-card">
+            <span class="activity-kicker">Kelompok Ibu</span>
+            <h3>Keterampilan Rumah Tangga</h3>
+            <p>Sesi praktik menjahit, olahan masakan, dan kerajinan tangan yang berpotensi menjadi usaha rumahan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story & Mission Section -->
+    <section class="section story-section" id="tentang">
+      <div class="container story-grid">
+        <div class="story-content">
+          <p class="section-label">Latar Belakang &amp; Misi</p>
+          <h2>Menjembatani Akses Pendidikan di Lingkungan Sekitar</h2>
+          <p>
+            Didirikan pada tahun <strong>2010</strong> oleh mendiang <strong>Almarhumah Ibu Ani Yudhoyono</strong> dan dikelola di bawah naungan <strong>Tunggadewi Foundation</strong> (yayasan sosial yang didirikan oleh Annisa Pohan Yudhoyono), Rumah Pintar Cikeas hadir untuk mendukung pendidikan anak-anak dari keluarga prasejahtera dan menengah ke bawah.
+          </p>
+          <p>
+            Setelah sempat ditutup sementara selama masa pandemi COVID-19, Rumah Pintar Cikeas kembali dibuka untuk melanjutkan misi sosialnya: mencerdaskan anak-anak sekaligus memberdayakan para ibu di wilayah Cikeas dan sekitarnya.
+          </p>
+        </div>
+
+        <div class="story-pillars">
+          <div class="pillar-item">
+            <span class="pillar-num">01</span>
+            <div>
+              <h3>Pendekatan Fun Learning</h3>
+              <p>Anak-anak tidak merasa terbebani, melainkan diajak bereksplorasi lewat buku, permainan, dan praktik langsung.</p>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">02</span>
+            <div>
+              <h3>Pemberdayaan Perempuan</h3>
+              <p>Ibu-ibu sekitar mendapatkan pelatihan keterampilan yang dapat langsung dimanfaatkan untuk menambah penghasilan keluarga.</p>
+            </div>
+          </div>
+          <div class="pillar-item">
+            <span class="pillar-num">03</span>
+            <div>
+              <h3>Terbuka untuk Kolaborasi</h3>
+              <p>Mengundang relawan pengajar, donatur buku, maupun komunitas sosial yang ingin berbagi ilmu bersama warga.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="section-label">Pertanyaan Umum</p>
+          <h2>Informasi Seputar Pendaftaran &amp; Kegiatan</h2>
+          <p>
+            Beberapa hal yang paling sering ditanyakan oleh orang tua, calon relawan, maupun donatur yang ingin berkunjung.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Apakah kegiatan belajar di Rumah Pintar Cikeas gratis?</summary>
+            <p>
+              Ya, seluruh fasilitas belajar di Rumah Pintar Cikeas disediakan secara bebas biaya (gratis) sebagai bentuk kepedulian sosial bagi anak-anak dan perempuan di lingkungan sekitar.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Siapa saja yang boleh mengikuti kegiatan di sini?</summary>
+            <p>
+              Program terbuka untuk anak-anak (dari usia dini hingga remaja) serta para ibu dan perempuan yang ingin mengikuti pelatihan keterampilan di Sentra Kriya.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Bagaimana cara menyalurkan donasi buku atau menjadi relawan?</summary>
+            <p>
+              Anda dapat mengisi formulir konfirmasi di bawah, menghubungi sekretariat Yayasan Tunggadewi di 021-7235781, atau mengirim pesan melalui Instagram resmi @rumahpintarcikeas.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Kapan jam operasional kegiatan berlangsung?</summary>
+            <p>
+              Umumnya kegiatan berjalan pada hari kerja dan jam belajar sekolah. Untuk jadwal kelas terbaru, disarankan memantau langsung akun Instagram @rumahpintarcikeas.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Participation / Volunteer / Registration Form -->
+    <section class="section join-section" id="partisipasi">
+      <div class="container join-grid">
+        <div class="join-info">
+          <p class="section-label">Terlibat Bersama Kami</p>
+          <h2>Pendaftaran Kelas, Relawan &amp; Donasi Buku</h2>
+          <p>
+            Ingin mendaftarkan anak untuk ikut kegiatan belajar, bergabung sebagai relawan pengajar, atau menyalurkan buku bacaan layak pakai? Siapkan pesan konfirmasi Anda lewat form di samping.
+          </p>
+
+          <div class="org-box">
+            <strong>Sekretariat Yayasan Pengampu</strong>
+            <p>Tunggadewi Foundation</p>
+            <ul>
+              <li>Telepon: <a href="tel:0217235781">021-7235781</a></li>
+              <li>Email: <a href="mailto:yayasantunggadewi@yahoo.com">yayasantunggadewi@yahoo.com</a></li>
+              <li>Web: <a href="https://www.tunggadewifoundation.org" target="_blank" rel="noopener noreferrer">tunggadewifoundation.org</a></li>
+              <li>Instagram: <a href="https://www.instagram.com/rumahpintarcikeas/" target="_blank" rel="noopener noreferrer">@rumahpintarcikeas</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="join-card">
+          <form id="joinForm" class="join-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Nama Lengkap</label>
+                <input type="text" id="senderName" name="senderName" placeholder="Contoh: Ibu Dewi / Kak Andi" required />
+              </div>
+              <div class="form-group">
+                <label for="senderPhone">Nomor HP / WhatsApp</label>
+                <input type="tel" id="senderPhone" name="senderPhone" placeholder="08xx-xxxx-xxxx" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="purposeSelect">Tujuan Menghubungi</label>
+              <select id="purposeSelect" name="purposeSelect">
+                <option value="Pendaftaran Kelas Anak (Gratis)">Pendaftaran Kelas Anak (Gratis)</option>
+                <option value="Pendaftaran Pelatihan Ibu (Sentra Kriya)">Pendaftaran Pelatihan Ibu (Sentra Kriya)</option>
+                <option value="Gabung Relawan Pengajar / Storyteller">Gabung Relawan Pengajar / Storyteller</option>
+                <option value="Donasi Buku / Alat Belajar">Donasi Buku / Alat Belajar</option>
+                <option value="Kunjungan / Kolaborasi Komunitas">Kunjungan / Kolaborasi Komunitas</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="senderNotes">Keterangan Singkat</label>
+              <textarea
+                id="senderNotes"
+                name="senderNotes"
+                rows="3"
+                placeholder="Misal: Ingin mendaftarkan anak usia 8 tahun untuk kelas membaca & Bahasa Inggris..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-cobalt btn-block">Buat Pesan Konfirmasi</button>
+          </form>
+
+          <div class="msg-preview" id="msgPreview" hidden>
+            <div class="msg-preview-head">
+              <strong>Format Pesan Siap Kirim</strong>
+              <button type="button" id="copyBtn" class="btn-text">Salin Teks</button>
+            </div>
+            <pre id="previewText"></pre>
+            <div class="msg-preview-actions">
+              <a id="emailLink" href="#" class="btn btn-cobalt btn-sm">Kirim via Email Yayasan</a>
+              <span class="copy-note" id="copyNote">Bisa juga disalin untuk dikirim ke DM Instagram @rumahpintarcikeas.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="section location-section" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <p class="section-label">Lokasi Rumah Pintar</p>
+          <h2>Berkunjung ke Jl. Letda Nasir No. 33</h2>
+          <dl class="loc-list">
+            <div>
+              <dt>Alamat</dt>
+              <dd>Jl. Letda Nasir No. 33, Desa Nagrak, Kec. Gunung Putri, Kab. Bogor, Jawa Barat</dd>
+            </div>
+            <div>
+              <dt>Operasional</dt>
+              <dd>Hari kerja / jam sekolah (cek jadwal kegiatan terbaru melalui Instagram resmi)</dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd>
+                <a href="https://www.instagram.com/rumahpintarcikeas/" target="_blank" rel="noopener noreferrer">
+                  @rumahpintarcikeas
+                </a>
+              </dd>
+            </div>
+          </dl>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Rumah+Pintar+Cikeas+Jl.+Letda+Nasir+No.33+Nagrak+Gunung+Putri+Bogor"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-marigold"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Buka di Google Maps
+          </a>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            title="Peta Lokasi Rumah Pintar Cikeas"
+            src="https://www.google.com/maps?q=Rumah+Pintar+Cikeas+Jl.+Letda+Nasir+No.33+Nagrak+Gunung+Putri+Bogor&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Rumah Pintar Cikeas</strong>
+        <p>Jl. Letda Nasir No. 33, Nagrak, Gunung Putri, Bogor &middot; Yayasan Tunggadewi</p>
+      </div>
+      <div class="footer-links">
+        <a href="#sentra">4 Sentra</a>
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#faq">FAQ</a>
+        <a href="#partisipasi">Relawan</a>
+        <a href="#lokasi">Lokasi</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="yearNow"></span> Rumah Pintar Cikeas
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
