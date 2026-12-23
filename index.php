@@ -160,6 +160,33 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     } elseif ($action === 'lock') {
         unset($_SESSION['catalog_unlocked']);
         $flashSuccess = 'Mode pengelola dikunci kembali.';
+    } elseif ($action === 'delete_project') {
+        if (empty($_SESSION['catalog_unlocked'])) {
+            $flashError = 'Silakan masukkan PIN pengelola terlebih dahulu untuk menghapus proyek.';
+        } else {
+            $targetFolder = trim((string) ($_POST['folder'] ?? ''));
+            if ($targetFolder === '' || !preg_match('/^[a-z0-9\-_]+$/i', $targetFolder)) {
+                $flashError = 'Nama folder tidak valid.';
+            } else {
+                $realBase = realpath($baseDir);
+                $realTarget = realpath($baseDir . DIRECTORY_SEPARATOR . $targetFolder);
+                if ($realBase === false || $realTarget === false || !is_dir($realTarget) || dirname($realTarget) !== $realBase) {
+                    $flashError = 'Folder proyek tidak ditemukan.';
+                } else {
+                    $it = new RecursiveDirectoryIterator($realTarget, RecursiveDirectoryIterator::SKIP_DOTS);
+                    $files = new RecursiveIteratorIterator($it, RecursiveIteratorIterator::CHILD_FIRST);
+                    foreach ($files as $file) {
+                        if ($file->isDir()) {
+                            rmdir($file->getRealPath());
+                        } else {
+                            unlink($file->getRealPath());
+                        }
+                    }
+                    rmdir($realTarget);
+                    $flashSuccess = "Proyek /{$targetFolder}/ berhasil dihapus.";
+                }
+            }
+        }
     } elseif ($action === 'upload_zip') {
         if (empty($_SESSION['catalog_unlocked'])) {
             $flashError = 'Silakan masukkan PIN pengelola terlebih dahulu.';
@@ -620,6 +647,17 @@ function e(string $value): string
       background-color: var(--green-hover);
     }
 
+    .btn-danger {
+      background-color: transparent;
+      color: #a1261b;
+      border-color: rgba(161, 38, 27, 0.3);
+    }
+
+    .btn-danger:hover {
+      background-color: #fdecea;
+      border-color: #a1261b;
+    }
+
     .btn-outline {
       background-color: transparent;
       color: var(--text);
@@ -832,6 +870,13 @@ function e(string $value): string
               <a href="./<?= e($project['folder']) ?>/" class="btn btn-primary">
                 Buka Web
               </a>
+              <?php if ($isUnlocked): ?>
+                <form method="post" style="margin:0;" onsubmit="return confirm('Yakin hapus folder /<?= e($project['folder']) ?>/ beserta seluruh filenya?');">
+                  <input type="hidden" name="action" value="delete_project" />
+                  <input type="hidden" name="folder" value="<?= e($project['folder']) ?>" />
+                  <button type="submit" class="btn btn-danger">Hapus</button>
+                </form>
+              <?php endif; ?>
             </div>
           </div>
         </article>
