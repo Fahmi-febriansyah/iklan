@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Randu — Kedai Kopi Rumah Kaca di Cikeas Udik</title>
+  <meta
+    name="description"
+    content="Kopi Randu, Jl. Swadaya No. 99, Cikeas Udik, Gunung Putri, Bogor. Kedai kopi terang beratap kaca dengan ruang ber-AC, sofa lounge, meja kerja, empat karakter biji kopi Nusantara, dan reservasi pilih meja."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="wrap header-row">
+      <a href="#top" class="logo" aria-label="Kopi Randu">
+        <span class="logo-word">Kopi Randu</span>
+        <span class="logo-sub">Cikeas Udik</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#ruang">Ruang</a>
+        <a href="#denah">Pilih Meja</a>
+        <a href="#biji">Biji Kopi</a>
+        <a href="#racikan">Racikan</a>
+        <a href="#menu">Menu</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="cart-btn" id="headerOrderBtn" aria-label="Lihat pesanan">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-count" id="headerCartCount">0</span>
+        </button>
+        <a href="#denah" class="btn btn-ink btn-sm">Book Meja</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#ruang" class="mobile-link">Ruang</a>
+      <a href="#denah" class="mobile-link">Pilih Meja</a>
+      <a href="#biji" class="mobile-link">Biji Kopi</a>
+      <a href="#racikan" class="mobile-link">Racikan</a>
+      <a href="#menu" class="mobile-link">Menu</a>
+      <a href="#lokasi" class="mobile-link">Lokasi</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <div class="hero-title-col">
+            <p class="kicker">
+              <span class="status-dot" id="liveStatusDot" aria-hidden="true"></span>
+              <span id="liveStatusText">Buka setiap hari · 09.00–22.00 WIB</span>
+            </p>
+            <h1>
+              Ngopi di bawah<br />
+              <em>atap kaca,</em> pulang<br />
+              bawa tenang.
+            </h1>
+          </div>
+
+          <div class="hero-side">
+            <p>
+              Kedai kopi terang di Jl. Swadaya No. 99, Cikeas Udik. Sofa terracotta yang empuk, kursi anyam untuk kerja, ruangan ber-AC, dan seduhan dari empat karakter biji kopi Nusantara.
+            </p>
+            <div class="hero-actions">
+              <a href="#denah" class="btn btn-terra">Pilih &amp; Book Meja</a>
+              <a href="#menu" class="link-arrow">Lihat menu <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Glasshouse window mosaic -->
+        <div class="window" aria-label="Galeri suasana Kopi Randu">
+          <div class="transom" aria-hidden="true"></div>
+          <figure class="pane pane-a">
+            <img src="assets/images/interior-indoor.jpg" alt="Ruang dalam Kopi Randu dengan sofa terracotta, kursi anyam hijau, dan jendela kaca berkusen hitam" loading="eager" />
+            <figcaption>Ruang dalam · Full AC</figcaption>
+          </figure>
+          <figure class="pane pane-b">
+            <img src="assets/images/hero-coffee.jpg" alt="Es kopi susu gula aren dan iced americano Kopi Randu" loading="eager" />
+            <figcaption>Es Kopi Susu Randu</figcaption>
+          </figure>
+          <figure class="pane pane-c">
+            <img src="assets/images/pourover-craft.jpg" alt="Seduh manual V60 di Kopi Randu" loading="eager" />
+            <figcaption>Seduh manual</figcaption>
+          </figure>
+          <figure class="pane pane-d">
+            <img src="assets/images/cafe-space.jpg" alt="Suasana Kopi Randu menjelang malam" loading="eager" />
+            <figcaption>Sore ke malam</figcaption>
+          </figure>
+        </div>
+
+        <dl class="spec-row">
+          <div>
+            <dt>Alamat</dt>
+            <dd>Jl. Swadaya No. 99, Cikeas Udik, Gunung Putri</dd>
+          </div>
+          <div>
+            <dt>Jam buka</dt>
+            <dd>Setiap hari, 09.00–22.00 WIB</dd>
+          </div>
+          <div>
+            <dt>Ruangan</dt>
+            <dd>Full AC, sofa lounge, meja kerja</dd>
+          </div>
+          <div>
+            <dt>Layanan</dt>
+            <dd>Dine-in, takeaway, booking meja</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Es Kopi Susu Randu</span><i></i>
+        <span>V60 Manual Brew</span><i></i>
+        <span>Caramel Sea Salt Latte</span><i></i>
+        <span>Robusta · Arabica · Liberika · Excelsa</span><i></i>
+        <span>Pisang Goreng Gula Aren</span><i></i>
+        <span>Es Kopi Susu Randu</span><i></i>
+        <span>V60 Manual Brew</span><i></i>
+        <span>Caramel Sea Salt Latte</span><i></i>
+        <span>Robusta · Arabica · Liberika · Excelsa</span><i></i>
+        <span>Pisang Goreng Gula Aren</span><i></i>
+      </div>
+    </div>
+
+    <!-- Ruang -->
+    <section class="section ruang" id="ruang">
+      <div class="wrap ruang-grid">
+        <div class="ruang-copy reveal">
+          <p class="label">01 — Ruang</p>
+          <h2>Terang seperti di teras, <em>sejuk seperti di rumah.</em></h2>
+          <p class="body-lg">
+            Atap kaca dan jendela lebar membuat ruangan terang sepanjang siang, sementara dua pendingin ruangan menjaga suhunya tetap nyaman. Datang sendiri untuk kerja, berdua untuk ngobrol, atau ramai-ramai untuk kumpul—ada sudutnya masing-masing.
+          </p>
+        </div>
+
+        <div class="feature-table reveal">
+          <div class="feature-cell">
+            <span class="f-num">A</span>
+            <h3>Sofa terracotta</h3>
+            <p>Sofa empuk berhadapan dengan meja kayu, enak untuk ngobrol lama.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="f-num">B</span>
+            <h3>Kursi anyam &amp; meja kerja</h3>
+            <p>Meja putih lebar dengan kursi anyam hijau, pas untuk buka laptop.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="f-num">C</span>
+            <h3>Stopkontak di dinding</h3>
+            <p>Colokan tersedia di sisi sofa dan area kerja, tidak perlu rebutan.</p>
+          </div>
+          <div class="feature-cell">
+            <span class="f-num">D</span>
+            <h3>Kaca lebar &amp; AC</h3>
+            <p>Cahaya alami masuk dari jendela, ruangan tetap sejuk walau terik.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Denah / Table Booking -->
+    <section class="section denah" id="denah">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="label">02 — Reservasi meja</p>
+            <h2>Pilih meja dulu, <em>datang tinggal duduk.</em></h2>
+          </div>
+          <p class="section-note">
+            Klik meja pada denah ruang dalam di bawah. Pilihan meja otomatis masuk ke pesan reservasi WhatsApp Anda.
+          </p>
+        </div>
+
+        <div class="denah-grid reveal">
+          <div class="plan-card">
+            <div class="plan-legend">
+              <span><i class="lg lg-sofa"></i>Sofa</span>
+              <span><i class="lg lg-table"></i>Meja kerja</span>
+              <span><i class="lg lg-group"></i>Rombongan</span>
+            </div>
+
+            <div class="plan-room">
+              <div class="plan-wall-top">Dinding poster biji kopi · stopkontak</div>
+              <div class="plan-glass">Jendela kaca</div>
+              <div class="plan-door">Pintu masuk</div>
+
+              <div class="plan-floor" role="radiogroup" aria-label="Pilih meja">
+                <button type="button" class="seat sofa a-s1" data-seat="S1" role="radio" aria-checked="false">
+                  <span class="shape"></span>
+                  <span class="seat-label"><b>S1</b> Sofa pojok · 1–2</span>
+                </button>
+                <button type="button" class="seat sofa a-s2" data-seat="S2" role="radio" aria-checked="false">
+                  <span class="shape"></span>
+                  <span class="seat-label"><b>S2</b> Sofa pojok · 1–2</span>
+                </button>
+                <button type="button" class="seat lounge a-l1" data-seat="L1" role="radio" aria-checked="true">
+                  <span class="shape"><span class="wood"></span></span>
+                  <span class="seat-label"><b>L1</b> Lounge tengah · 3–4</span>
+                </button>
+                <button type="button" class="seat lounge a-l2" data-seat="L2" role="radio" aria-checked="false">
+                  <span class="shape"><span class="wood"></span></span>
+                  <span class="seat-label"><b>L2</b> Lounge dekat kaca · 3–4</span>
+                </button>
+                <button type="button" class="seat table a-m1" data-seat="M1" role="radio" aria-checked="false">
+                  <span class="shape"></span>
+                  <span class="seat-label"><b>M1</b> Meja kerja A · 2–4</span>
+                </button>
+                <button type="button" class="seat table a-m2" data-seat="M2" role="radio" aria-checked="false">
+                  <span class="shape"></span>
+                  <span class="seat-label"><b>M2</b> Meja kerja B · 2–4</span>
+                </button>
+                <button type="button" class="seat group a-g1" data-seat="G1" role="radio" aria-checked="false">
+                  <span class="shape"></span>
+                  <span class="seat-label"><b>G1</b> Gabung meja rombongan · 5–10</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="seat-info" id="selectedSeatBanner" aria-live="polite"></div>
+          </div>
+
+          <div class="book-card">
+            <h3>Form reservasi</h3>
+            <form id="tableBookingForm" class="form">
+              <div class="field">
+                <label for="bookSeatDisplay">Meja terpilih</label>
+                <input type="text" id="bookSeatDisplay" readonly />
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="bookName">Nama</label>
+                  <input type="text" id="bookName" placeholder="Nama pemesan" required />
+                </div>
+                <div class="field">
+                  <label for="bookGuests">Jumlah orang</label>
+                  <input type="number" id="bookGuests" min="1" max="20" value="3" required />
+                </div>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label for="bookDate">Tanggal</label>
+                  <input type="date" id="bookDate" required />
+                </div>
+                <div class="field">
+                  <label for="bookTime">Jam datang</label>
+                  <input type="time" id="bookTime" value="16:00" min="09:00" max="21:30" required />
+                </div>
+              </div>
+              <div class="field">
+                <label for="bookPurpose">Keperluan</label>
+                <select id="bookPurpose">
+                  <option value="Nongkrong santai">Nongkrong santai</option>
+                  <option value="Kerja / laptopan">Kerja / laptopan</option>
+                  <option value="Meeting kecil">Meeting kecil</option>
+                  <option value="Kumpul komunitas / rombongan">Kumpul komunitas / rombongan</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bookNotes">Catatan (opsional)</label>
+                <input type="text" id="bookNotes" placeholder="Contoh: minta dekat colokan" />
+              </div>
+              <button type="submit" class="btn btn-ink btn-block">Buat pesan reservasi</button>
+            </form>
+
+            <div class="result" id="tableWaResult" hidden>
+              <div class="result-head">
+                <strong>Pesan siap kirim</strong>
+                <button type="button" id="copyTableBtn" class="text-btn">Salin</button>
+              </div>
+              <pre id="tableWaText"></pre>
+              <div class="result-actions">
+                <a id="tableWaLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sage btn-sm">Kirim via WhatsApp</a>
+                <span id="copyTableStatus" class="hint"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Biji Kopi (poster wall) -->
+    <section class="section biji" id="biji">
+      <div class="wrap">
+        <div class="section-head on-dark reveal">
+          <div>
+            <p class="label">03 — Dinding biji kopi</p>
+            <h2>Empat biji, <em>empat karakter.</em></h2>
+          </div>
+          <p class="section-note">
+            Empat poster di dinding kedai bukan sekadar hiasan. Ini empat jenis biji kopi yang kami kenalkan lewat setiap seduhan.
+          </p>
+        </div>
+
+        <div class="poster-row reveal">
+          <article class="poster">
+            <span class="poster-no">01</span>
+            <h3>Robusta</h3>
+            <p class="poster-sub">The strong coffee</p>
+            <svg class="bean" viewBox="0 0 120 160" aria-hidden="true">
+              <defs>
+                <radialGradient id="beanA" cx="40%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#9a4a2c" />
+                  <stop offset="1" stop-color="#3d1a0e" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="60" cy="80" rx="46" ry="66" fill="url(#beanA)" />
+              <path d="M58 16c-18 26 18 52 2 128" fill="none" stroke="#1d0c06" stroke-width="6" stroke-linecap="round" />
+            </svg>
+            <p>Body tebal, kafein lebih tinggi, aroma kacang panggang dan cokelat gelap. Fondasi es kopi susu yang terasa.</p>
+          </article>
+
+          <article class="poster">
+            <span class="poster-no">02</span>
+            <h3>Arabica</h3>
+            <p class="poster-sub">The premium coffee</p>
+            <svg class="bean" viewBox="0 0 120 160" aria-hidden="true">
+              <defs>
+                <radialGradient id="beanB" cx="40%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#a85a34" />
+                  <stop offset="1" stop-color="#44200f" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="60" cy="80" rx="42" ry="64" fill="url(#beanB)" />
+              <path d="M60 18c-16 30 16 56 0 124" fill="none" stroke="#1d0c06" stroke-width="5" stroke-linecap="round" />
+            </svg>
+            <p>Aroma kompleks dengan keasaman halus dan sentuhan buah. Paling pas diseduh manual atau dibuat americano.</p>
+          </article>
+
+          <article class="poster">
+            <span class="poster-no">03</span>
+            <h3>Liberika</h3>
+            <p class="poster-sub">The bold &amp; rare coffee</p>
+            <svg class="bean" viewBox="0 0 120 160" aria-hidden="true">
+              <defs>
+                <radialGradient id="beanC" cx="40%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#8f4426" />
+                  <stop offset="1" stop-color="#36170b" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="60" cy="80" rx="50" ry="70" fill="url(#beanC)" />
+              <path d="M56 12c-20 30 20 58 4 136" fill="none" stroke="#1d0c06" stroke-width="6" stroke-linecap="round" />
+            </svg>
+            <p>Biji besar yang jarang ditemui, dengan aroma nangka dan kayu hangat. Rasanya tegas dan mudah diingat.</p>
+          </article>
+
+          <article class="poster">
+            <span class="poster-no">04</span>
+            <h3>Excelsa</h3>
+            <p class="poster-sub">The exotic coffee</p>
+            <svg class="bean" viewBox="0 0 120 160" aria-hidden="true">
+              <defs>
+                <radialGradient id="beanD" cx="40%" cy="35%" r="70%">
+                  <stop offset="0" stop-color="#b0623a" />
+                  <stop offset="1" stop-color="#4a2211" />
+                </radialGradient>
+              </defs>
+              <ellipse cx="60" cy="80" rx="40" ry="60" fill="url(#beanD)" />
+              <path d="M60 22c-14 28 14 52 0 116" fill="none" stroke="#1d0c06" stroke-width="5" stroke-linecap="round" />
+            </svg>
+            <p>Rasa berlapis antara buah yang cerah dan nada gelap. Memberi kedalaman berbeda di setiap tegukan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Racikan / Mood -->
+    <section class="section racikan" id="racikan">
+      <div class="wrap racikan-grid reveal">
+        <div>
+          <p class="label">04 — Bingung pesan apa?</p>
+          <h2>Pilih suasana, <em>kami pilihkan gelasnya.</em></h2>
+          <div class="mood-list" role="tablist" aria-label="Pilih suasana">
+            <button type="button" class="mood-btn active" data-mood="fokus" role="tab" aria-selected="true">
+              <span class="mood-idx">i.</span> Butuh fokus kerja
+            </button>
+            <button type="button" class="mood-btn" data-mood="creamy" role="tab" aria-selected="false">
+              <span class="mood-idx">ii.</span> Mau yang creamy, manis pas
+            </button>
+            <button type="button" class="mood-btn" data-mood="segar" role="tab" aria-selected="false">
+              <span class="mood-idx">iii.</span> Lagi rehat dari kopi
+            </button>
+            <button type="button" class="mood-btn" data-mood="sore" role="tab" aria-selected="false">
+              <span class="mood-idx">iv.</span> Nongkrong sore
+            </button>
+          </div>
+        </div>
+
+        <div class="mood-card" id="moodResult" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="label">05 — Menu</p>
+            <h2>Daftar gelas &amp; <em>teman ngopi.</em></h2>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Kategori menu">
+            <button type="button" class="tab active" data-cat="all" role="tab" aria-selected="true">Semua</button>
+            <button type="button" class="tab" data-cat="signature" role="tab" aria-selected="false">Signature</button>
+            <button type="button" class="tab" data-cat="espresso" role="tab" aria-selected="false">Espresso &amp; manual</button>
+            <button type="button" class="tab" data-cat="non-kopi" role="tab" aria-selected="false">Non-kopi</button>
+            <button type="button" class="tab" data-cat="camilan" role="tab" aria-selected="false">Camilan</button>
+          </div>
+        </div>
+
+        <div class="menu-list" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Lokasi -->
+    <section class="section lokasi" id="lokasi">
+      <div class="wrap lokasi-grid reveal">
+        <div>
+          <p class="label">06 — Lokasi</p>
+          <h2>Jl. Swadaya No. 99, <em>Cikeas Udik.</em></h2>
+          <dl class="loc-list">
+            <div>
+              <dt>Alamat lengkap</dt>
+              <dd>Jl. Swadaya No. 99, Cikeas Udik, Kec. Gunung Putri, Kab. Bogor, Jawa Barat 16966</dd>
+            </div>
+            <div>
+              <dt>Jam buka</dt>
+              <dd>Setiap hari, 09.00–22.00 WIB</dd>
+            </div>
+            <div>
+              <dt>Fasilitas</dt>
+              <dd>Ruang ber-AC, Wi-Fi, stopkontak, sofa lounge, meja kerja, parkir</dd>
+            </div>
+          </dl>
+          <div class="loc-actions">
+            <a href="https://www.google.com/maps/search/?api=1&query=Kopi+Randu+Jl.+Swadaya+No.99+Cikeas+Udik+Gunung+Putri+Bogor" target="_blank" rel="noopener noreferrer" class="btn btn-terra">Buka Google Maps</a>
+            <a href="#denah" class="link-arrow">Book meja <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="map-frame">
+          <iframe
+            title="Peta lokasi Kopi Randu"
+            src="https://www.google.com/maps?q=Kopi+Randu+Jl.+Swadaya+No.99+Cikeas+Udik+Gunung+Putri+Bogor&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer-word">Kopi Randu</p>
+      <div class="footer-row">
+        <span>Jl. Swadaya No. 99, Cikeas Udik, Gunung Putri, Bogor</span>
+        <span>Setiap hari · 09.00–22.00 WIB</span>
+        <a href="#top" class="footer-top-link">Kembali ke atas &uarr;</a>
+        <span>&copy; <span id="yearNow"></span> Kopi Randu</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating tray -->
+  <div class="tray" id="orderTrayBar" hidden>
+    <div class="tray-text">
+      <strong id="trayCountText">0 item</strong>
+      <span id="traySeatHint">Meja L1</span>
+    </div>
+    <button type="button" class="btn btn-terra btn-sm" id="openOrderDrawerBtn">Lihat pesanan</button>
+  </div>
+
+  <!-- Order drawer -->
+  <div class="drawer-bg" id="orderDrawer" hidden>
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-head">
+        <h3 id="drawerTitle">Pesanan Anda</h3>
+        <button type="button" class="drawer-close" id="closeDrawerBtn" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="drawer-items" id="drawerItems"></div>
+
+      <form id="orderForm" class="form">
+        <div class="field-row">
+          <div class="field">
+            <label for="customerName">Nama</label>
+            <input type="text" id="customerName" placeholder="Nama Anda" required />
+          </div>
+          <div class="field">
+            <label for="orderType">Jenis pesanan</label>
+            <select id="orderType">
+              <option value="Dine-in">Dine-in</option>
+              <option value="Takeaway">Takeaway</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="sugarLevel">Gula</label>
+            <select id="sugarLevel">
+              <option value="Normal sugar">Normal</option>
+              <option value="Less sugar">Less sugar</option>
+              <option value="No sugar">No sugar</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="iceLevel">Es</label>
+            <select id="iceLevel">
+              <option value="Normal ice">Normal</option>
+              <option value="Less ice">Less ice</option>
+              <option value="Hangat">Hangat</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="orderNotes">Catatan (opsional)</label>
+          <input type="text" id="orderNotes" placeholder="Contoh: datang jam 16.00" />
+        </div>
+        <button type="submit" class="btn btn-ink btn-block">Buat pesan WhatsApp</button>
+      </form>
+
+      <div class="result" id="waResult" hidden>
+        <div class="result-head">
+          <strong>Pesan siap kirim</strong>
+          <button type="button" id="copyOrderBtn" class="text-btn">Salin</button>
+        </div>
+        <pre id="orderMessageOutput"></pre>
+        <div class="result-actions">
+          <a id="waSendLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sage btn-sm">Kirim via WhatsApp</a>
+          <span id="copyOrderStatus" class="hint"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Minimal Photo Lightbox -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Tutup pratinjau">&times;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption id="lightboxCap"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Micro Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
