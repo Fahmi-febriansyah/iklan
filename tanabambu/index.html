@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanabambu Resto — Masakan Prasmanan Ndeso di Rimbun Bambu Cikeas</title>
+  <meta
+    name="description"
+    content="Tanabambu Resto di Jl. Letda Nasir No. 36A, Nagrak, Gunung Putri, Bogor. Restoran bernuansa pedesaan Jawa dengan rumah Joglo antik dari Sragen di lahan bambu 4.000 m². Menyajikan prasmanan Gulai Entok, Sayur Lodeh, aneka sambal, gorengan dadakan, dan Es Cendol Durian."
+  />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Tanabambu Resto">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 3v18M15 3v18" />
+            <path d="M7.5 9h3M7.5 15h3M13.5 7h3M13.5 13h3M13.5 18h3" />
+            <path d="M15 8c2.5-1.5 4.5-1.2 6 0-1.2 2-3.5 2.7-6 2" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <strong>Tanabambu</strong>
+          <span>Cibubur &middot; Cikeas</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigasi Utama">
+        <a href="#suasana">Suasana &amp; Joglo</a>
+        <a href="#prasmanan">Meja Prasmanan</a>
+        <a href="#jajanan">Jajanan &amp; Cendol</a>
+        <a href="#acara">Acara &amp; Info</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#reservasi" class="btn btn-clay btn-sm">Reservasi Rombongan</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav-mobile" id="mobileNav" hidden>
+      <a href="#suasana" class="mobile-link">Suasana &amp; Joglo</a>
+      <a href="#prasmanan" class="mobile-link">Meja Prasmanan</a>
+      <a href="#jajanan" class="mobile-link">Jajanan &amp; Cendol</a>
+      <a href="#acara" class="mobile-link">Acara &amp; Info</a>
+      <a href="#lokasi" class="mobile-link">Lokasi</a>
+      <a href="#reservasi" class="btn btn-clay mobile-link">Reservasi Rombongan</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-Bleed Cinematic Heritage Hero -->
+    <section class="hero-cinema">
+      <img
+        src="assets/images/hero-joglo.jpg"
+        alt="Bangunan Rumah Joglo kayu jati antik Tanabambu di tengah pepohonan bambu rimbun di kawasan Cikeas Bogor"
+        class="hero-bg"
+        loading="eager"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-kicker">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Jl. Letda Nasir No. 36A &middot; Nagrak, Gunung Putri, Bogor
+          </p>
+          <h1>
+            Serasa Pulang ke <em>Rumah Eyang</em> di Tengah Rimbun Bambu.
+          </h1>
+          <p class="hero-lead">
+            Rumah makan prasmanan bernuansa pedesaan Jawa tempo dulu di atas lahan 4.000 m². Nikmati masakan rumahan di bawah Joglo antik Sragen, lengkap dengan bale-bale bambu, gorengan hangat, dan Es Cendol Durian.
+          </p>
+          <div class="hero-actions">
+            <a href="#prasmanan" class="btn btn-clay btn-lg">Jelajahi Meja Prasmanan</a>
+            <a href="#reservasi" class="btn btn-ghost-light btn-lg">Rencanakan Kunjungan</a>
+          </div>
+        </div>
+
+        <aside class="hero-hours-card" aria-label="Jam Operasional">
+          <div class="hours-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg>
+            <span>Jam Buka Setiap Hari</span>
+          </div>
+          <div class="hours-row">
+            <span>Senin – Jumat</span>
+            <strong>09.00 – 21.00 WIB</strong>
+          </div>
+          <div class="hours-row">
+            <span>Sabtu, Minggu &amp; Libur</span>
+            <strong>07.00 – 21.00 WIB</strong>
+          </div>
+          <p class="hours-note">Buka lebih pagi di akhir pekan untuk sarapan ndeso bareng keluarga.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Editorial Heritage Facts Grid -->
+    <section class="heritage-strip" aria-label="Keistimewaan Tanabambu">
+      <div class="container heritage-grid">
+        <div class="heritage-cell">
+          <span class="cell-num">±4.000 m²</span>
+          <p>Lahan teduh penuh pepohonan bambu asli di jalur alternatif Cibubur–Cikeas.</p>
+        </div>
+        <div class="heritage-cell">
+          <span class="cell-num">Joglo Sragen</span>
+          <p>Bangunan rumah joglo kayu jati antik yang didatangkan langsung dari Jawa Tengah.</p>
+        </div>
+        <div class="heritage-cell">
+          <span class="cell-num">Prasmanan</span>
+          <p>Ambil sendiri aneka masakan rumahan Jawa–Sunda sesuai selera di meja ramesan.</p>
+        </div>
+        <div class="heritage-cell">
+          <span class="cell-num">Mulai Rp 7rb</span>
+          <p>Pilihan sayur, lauk, sambal, dan jajanan pasar dengan harga bersahabat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suasana & Joglo Editorial Section -->
+    <section class="section story-section" id="suasana">
+      <div class="container story-layout">
+        <div class="story-copy">
+          <p class="eyebrow">Suasana &amp; Arsitektur</p>
+          <h2>Teduhnya Kampung Halaman, Tak Jauh dari Cibubur</h2>
+          <p class="lead-para">
+            Begitu melangkah masuk melewati rimbunan pohon bambu, hiruk-pikuk kota perlahan berganti dengan sejuknya angin dan hangatnya suasana pedesaan tempo dulu.
+          </p>
+          <p>
+            Di <strong>Tanabambu</strong>, area makan tersebar di pendopo Joglo antik asal Sragen, deretan meja kayu klasik, hingga bale-bale bambu yang menghadap taman hijau. Setiap sudut ditata dengan ornamen jadul dan properti budaya sehingga memberi pengalaman layaknya mudik ke rumah Eyang.
+          </p>
+
+          <div class="story-highlights">
+            <div class="highlight-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 10l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+              </svg>
+              <div>
+                <strong>Joglo Antik &amp; Bale-Bale Bambu</strong>
+                <span>Bebas pilih duduk di pendopo luas atau lesehan santai di bale-bale.</span>
+              </div>
+            </div>
+            <div class="highlight-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22c4-4 6-7.5 6-11a6 6 0 0 0-12 0c0 3.5 2 7 6 11z" />
+                <circle cx="12" cy="11" r="2" />
+              </svg>
+              <div>
+                <strong>Akses Mudah dari Tol Cimanggis–Cibitung</strong>
+                <span>Berada di Jl. Letda Nasir No. 36A, dekat Ciangsana &amp; Cikeas.</span>
+              </div>
+            </div>
+            <div class="highlight-line">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+              <div>
+                <strong>Ramah Keluarga, Lansia &amp; Anak</strong>
+                <span>Area terbuka yang lega membuat acara kumpul besar terasa leluasa.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-visual">
+          <figure class="framed-photo">
+            <img
+              src="assets/images/prasmanan-ndeso.jpg"
+              alt="Meja prasmanan masakan Jawa dan Sunda tradisional di wadah tanah liat dan tampah bambu"
+              loading="lazy"
+            />
+            <figcaption>
+              Sajian rumahan disajikan hangat di meja prasmanan—ambil nasi, sayur, dan lauk sesuai selera.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meja Prasmanan Menu Section -->
+    <section class="section menu-section" id="prasmanan">
+      <div class="container">
+        <div class="menu-top">
+          <div>
+            <p class="eyebrow">Meja Prasmanan &amp; Ramesan</p>
+            <h2>Masakan Rumahan Jawa–Sunda yang Bikin Kangen</h2>
+            <p class="section-sub">
+              Sistem <em>self-service</em> prasmanan memudahkan Anda memilih sendiri porsi nasi, sayur berkuah, lauk pauk, hingga sambal dadak favorit.
+            </p>
+          </div>
+          <div class="menu-tabs" role="tablist" aria-label="Kategori Menu Tanabambu">
+            <button class="menu-tab active" data-cat="all" role="tab" aria-selected="true">Semua</button>
+            <button class="menu-tab" data-cat="lauk" role="tab" aria-selected="false">Lauk &amp; Kuah</button>
+            <button class="menu-tab" data-cat="sayur" role="tab" aria-selected="false">Sayur Rumahan</button>
+            <button class="menu-tab" data-cat="sambal" role="tab" aria-selected="false">Sambal &amp; Pepes</button>
+            <button class="menu-tab" data-cat="jajanan" role="tab" aria-selected="false">Jajanan &amp; Minuman</button>
+          </div>
+        </div>
+
+        <div class="menu-ledger" id="menuLedger" aria-live="polite"></div>
+
+        <div class="self-service-note">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <p>
+            <strong>Catatan Sistem Prasmanan:</strong> Pilihan lauk dan sayur harian dapat bervariasi mengikuti ketersediaan bahan segar di dapur setiap harinya.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Smoked Teak Spotlight: Jajanan Pasar, Gorengan & Es Cendol -->
+    <section class="section teak-spotlight" id="jajanan">
+      <div class="container spotlight-grid">
+        <div class="spotlight-photo">
+          <img
+            src="assets/images/cendol-jajanan.jpg"
+            alt="Es Cendol Durian segar bersama tampah gorengan dadakan dan jajanan pasar tradisional"
+            loading="lazy"
+          />
+        </div>
+        <div class="spotlight-copy">
+          <p class="eyebrow eyebrow-warm">Pojok Jajanan &amp; Sarapan Akhir Pekan</p>
+          <h2>Gorengan Dadakan, Jajanan Pasar &amp; Es Cendol Durian</h2>
+          <p>
+            Belum lengkap rasanya mampir ke Tanabambu tanpa menyicipi pojok gorengan yang digoreng hangat dadakan, aneka jajanan pasar tradisional, serta segelas <strong>Es Cendol Durian</strong> yang legit dan menyegarkan.
+          </p>
+          <p>
+            Khusus hari <strong>Sabtu, Minggu, dan Hari Libur</strong>, Tanabambu buka lebih awal mulai pukul <strong>07.00 WIB</strong>—pas sekali jadi tujuan sarapan pagi setelah olahraga atau jalan santai bersama keluarga.
+          </p>
+          <div class="spotlight-tags">
+            <span>Buka 07.00 WIB (Weekend)</span>
+            <span>Gorengan Hangat Dadakan</span>
+            <span>Es Cendol Durian</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acara, Rombongan & FAQ Section -->
+    <section class="section gathering-section" id="acara">
+      <div class="container">
+        <div class="gathering-head">
+          <p class="eyebrow">Kumpul &amp; Acara</p>
+          <h2>Cocok untuk Setiap Momen Kebersamaan</h2>
+        </div>
+
+        <div class="gathering-cards">
+          <article class="g-card">
+            <span class="g-num">01</span>
+            <h3>Sarapan &amp; Makan Keluarga</h3>
+            <p>Suasana rimbun dan menu rumahan membuat semua generasi—dari kakek-nenek hingga cucu—merasa nyaman makan bersama.</p>
+          </article>
+          <article class="g-card">
+            <span class="g-num">02</span>
+            <h3>Arisan, Reuni &amp; Syukuran</h3>
+            <p>Area pendopo Joglo dan deretan bale-bale bambu mampu menampung rombongan besar dengan tata ruang yang lega.</p>
+          </article>
+          <article class="g-card">
+            <span class="g-num">03</span>
+            <h3>Gathering &amp; Acara Budaya</h3>
+            <p>Dengan lahan sekitar 4.000 m², Tanabambu juga kerap menjadi tempat kumpul komunitas, rapat santai, hingga agenda budaya.</p>
+          </article>
+        </div>
+
+        <div class="faq-block">
+          <div class="faq-title-col">
+            <p class="eyebrow">Tanya Jawab</p>
+            <h3>Hal yang Sering Ditanyakan Pengunjung</h3>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>Bagaimana cara memesan makanan di Tanabambu?</summary>
+              <p>Tanabambu menerapkan sistem prasmanan (<em>self-service</em>). Anda cukup mengambil piring, memilih sendiri nasi, sayur, lauk, dan sambal di meja saji, lalu menghitungnya di kasir sebelum menikmati hidangan di Joglo atau bale-bale.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Jam berapa buka untuk sarapan di akhir pekan?</summary>
+              <p>Pada hari Sabtu, Minggu, dan hari libur nasional, Tanabambu buka lebih pagi mulai pukul 07.00 hingga 21.00 WIB. Untuk hari Senin–Jumat buka pukul 09.00 – 21.00 WIB.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Apakah perlu reservasi jika datang bersama rombongan?</summary>
+              <p>Untuk rombongan keluarga besar, arisan, atau acara kantor, sangat disarankan melakukan konfirmasi tempat lebih awal melalui kontak resmi atau bio Instagram @tanabambu agar area duduk bisa disiapkan.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Location Section -->
+    <section class="section visit-section" id="reservasi">
+      <div class="container visit-grid">
+        <div class="reservation-panel">
+          <p class="eyebrow">Reservasi &amp; Rombongan</p>
+          <h2>Siapkan Pesan Konfirmasi Tempat</h2>
+          <p class="panel-intro">
+            Mau datang bareng keluarga besar atau rombongan arisan? Lengkapi data singkat di bawah untuk menyusun pesan reservasi yang rapi dan siap dikirim ke WhatsApp atau DM Instagram <strong>@tanabambu</strong>.
+          </p>
+
+          <form id="reservationForm" class="res-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="guestName">Nama Pemesan</label>
+                <input type="text" id="guestName" placeholder="Contoh: Ibu Ratna" required />
+              </div>
+              <div class="form-group">
+                <label for="guestCount">Jumlah Tamu</label>
+                <input type="number" id="guestCount" min="1" max="200" value="6" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="visitDate">Tanggal Kunjungan</label>
+                <input type="date" id="visitDate" required />
+              </div>
+              <div class="form-group">
+                <label for="visitSlot">Waktu Kunjungan</label>
+                <select id="visitSlot">
+                  <option value="Sarapan Pagi (07.30 – 10.00 WIB)">Sarapan Pagi (Weekend 07.00+ WIB)</option>
+                  <option value="Makan Siang (11.30 – 14.00 WIB)" selected>Makan Siang (11.30 – 14.00 WIB)</option>
+                  <option value="Sore Santai (15.00 – 17.30 WIB)">Sore Santai (15.00 – 17.30 WIB)</option>
+                  <option value="Makan Malam (18.30 – 20.30 WIB)">Makan Malam (18.30 – 20.30 WIB)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="areaChoice">Pilihan Area Duduk</label>
+              <select id="areaChoice">
+                <option value="Pendopo Joglo Utama">Pendopo Joglo Utama</option>
+                <option value="Bale-Bale Bambu (Lesehan)">Bale-Bale Bambu (Lesehan)</option>
+                <option value="Area Rombongan / Arisan">Area Rombongan / Arisan</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="guestNotes">Catatan Tambahan (Opsional)</label>
+              <textarea id="guestNotes" rows="2" placeholder="Misal: Ada tamu lansia, mohon meja yang dekat akses parkir..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-clay btn-block">Buat Format Pesan Reservasi</button>
+          </form>
+
+          <div class="msg-box" id="msgBox" hidden>
+            <div class="msg-head">
+              <strong>Pesan Siap Kirim</strong>
+              <button type="button" id="copyBtn" class="btn-link">Salin Teks</button>
+            </div>
+            <pre id="msgOutput"></pre>
+            <div class="msg-actions">
+              <a id="waLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-moss btn-sm">Buka WhatsApp</a>
+              <span id="copyStatus" class="copy-hint">Atau salin teks ke DM @tanabambu.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="location-panel" id="lokasi">
+          <p class="eyebrow">Lokasi &amp; Petunjuk Arah</p>
+          <h2>Mampir ke Tanabambu</h2>
+          <dl class="loc-details">
+            <div>
+              <dt>Alamat Lengkap</dt>
+              <dd>Jl. Letda Nasir No. 36A, RT.4/RW.4, Nagrak, Kec. Gunung Putri, Kab. Bogor, Jawa Barat 16967</dd>
+            </div>
+            <div>
+              <dt>Jam Operasional</dt>
+              <dd>Senin–Jumat: 09.00 – 21.00 WIB &middot; Sabtu–Minggu &amp; Libur: 07.00 – 21.00 WIB</dd>
+            </div>
+            <div>
+              <dt>Instagram Resmi</dt>
+              <dd>
+                <a href="https://www.instagram.com/tanabambu" target="_blank" rel="noopener noreferrer">@tanabambu</a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="map-box">
+            <iframe
+              title="Peta Lokasi Tanabambu Resto"
+              src="https://www.google.com/maps?q=Tanabambu+Jl.+Letda+Nasir+No.36A+Nagrak+Gunung+Putri+Bogor&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Tanabambu+Jl.+Letda+Nasir+No.36A+Nagrak+Gunung+Putri+Bogor"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline btn-block"
+          >
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            Buka Petunjuk Arah di Google Maps
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Tanabambu Resto</strong>
+        <p>Jl. Letda Nasir No. 36A, Nagrak, Kec. Gunung Putri, Kab. Bogor</p>
+      </div>
+      <div class="footer-nav">
+        <a href="#suasana">Suasana</a>
+        <a href="#prasmanan">Prasmanan</a>
+        <a href="#jajanan">Jajanan</a>
+        <a href="#acara">Acara</a>
+        <a href="#reservasi">Reservasi</a>
+        <a href="#lokasi">Lokasi</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="yearNow"></span> Tanabambu Resto
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
